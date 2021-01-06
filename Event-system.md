@@ -113,5 +113,6 @@ public class IntEventListener : MonoBehaviour
 ```
 
 ### More info
-- Check out the initial introduction of the Event system in [Episode 2 of the Livestream](https://youtu.be/ukE73ifSrTM?t=2275) (37:55). Keep in mind that some details of the implementation might have changed since then. This wiki is more updated.
+- The [2nd Devlog Video](https://www.youtube.com/watch?v=WLDgtRNK2VE) is a quick recap of how we used ScriptableObjects to drive event channels.
+- We initially introduced the Event system in [Episode 2 of the Livestream](https://youtu.be/ukE73ifSrTM?t=2275) (37:55). Keep in mind that some details of the implementation might have changed since then. This wiki is more updated.
 - If you would like to know more about multiple arguments version of UnityEvent, you can see [examples in the documentation](https://docs.unity3d.com/ScriptReference/Events.UnityEvent.html) using up to 4 parameters.
