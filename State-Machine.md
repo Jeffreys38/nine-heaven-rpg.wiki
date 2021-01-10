@@ -12,6 +12,7 @@ In Chop Chop, we implemented a custom state machine solution based on Scriptable
 	- [Creating a State](#creating-a-state)
 	- [Creating Action and Conditions](#creating-actions-and-conditions)
 	- [Creating a Transition Table](#creating-a-transition-table)
+- [The Transition Table Editor window](#the-transition-table-editor-window)
 
 ### Two-Parts Implementation
 This implementation is divided into two parts: the configuration, which happens at edit time and is based on **ScriptableObjects**, and the **runtime** part.
@@ -48,4 +49,13 @@ From there, you can start adding transitions by using the **Add transition** but
 
 The transition table is organized by 'From States'. This means that you'll see expandable groups with the names of the 'From States' as their headers, and expanding one will list all of the 'To States' it can transition to, along with their conditions. Transitions that take priority within a 'From State' should be sorted first, as they are checked sequentially and the first one that is met will trigger the transition. You can sort them with the up and down arrow buttons by the 'To State'. You can also remove a transition with the minus (-) button. Removing all the 'To State's from a 'From State' will remove the 'From State' from the table. You can also sort the 'From States'. However, only the first one is important to set up correctly as it will be the initial state of your state machine; subsequent ordering is purely preferential. And if you need to edit a State in your Transitions Table, besides finding the asset in the project window, you can simply click on the tools (![SceneViewTools](https://raw.githubusercontent.com/halak/unity-editor-icons/master/icons/small/SceneViewTools.png)) button by the name of the State. This will display the State editor within the Table editor, allowing you to easily navigate back and forth between them.
 
-Finally, you can edit your Transition Table by finding the asset in the Project window, or by navigating to ChopChop > State Machine > Transition Table Editor and selecting it from the list.
+### The Transition Table Editor window
+You can edit your Transition Table in 2 locations: either (1) directly in the Inspector, by selecting the ScriptableObject asset in the Project window, or (2) with a custom-made Editor window which can be found under ChopChop > Transition Table Editor from the top menu. The window lists all Transition Tabels found in the project on the column to the left, for easy access.
+
+This is what the Transition Table Editor window looks like:
+
+![Transition Table Editor window](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/TransitionTable_PigChef.png)
+
+And this is the same window while editing the Actions connected to a State:
+
+![Transition Table Editor window showing actions](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/TransitionTable_PigChef_Actions.png)
