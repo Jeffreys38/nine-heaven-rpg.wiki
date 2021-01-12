@@ -1,5 +1,3 @@
-# State Machine
-
 A state machine is an object that can be in one of multiple **states**. Each of these **states** performs a specific set of **actions**, and can **transition** to different **states** based on predefined **conditions**.
 
 In Chop Chop, we implemented a custom state machine solution based on ScriptableObjects, and we use it mainly to power characters (including the main protagonist). See below for details on the implementation.
