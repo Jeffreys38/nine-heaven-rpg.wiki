@@ -8,13 +8,15 @@ This page is designed to give you a quick overview of the game architecture. Muc
 - [Game data](#Game-data)
 
 ### Scenes
-We use additive scene loading in the game. The scene flow is as follows:
-- The game always begins with a Unity scene called `Instantiation`. This scene persists throughout the whole game, and houses the game's managers which perform across-scene operations, like playing audio or loading new locations. If you ever start the game from any other Unity scene, there is a little editor-only hack that will load `Instantiation`, so these scripts are present.
-- Right after this, the `MainMenu` scene is loaded (`Instantiation` stays). This houses all the main menu UI, settings, and allows to begin gameplay.
-- After the main menu, gameplay begins and the loading system will load/unload what we call _Locations_. In addition to the scene(s) that constitute a Location, a permanent `GameplayUI` scene is always loaded for as long as the player is in gameplay.
-- If the player returns to the main menu, `MainMenu` is loaded again and all the Location scenes unloaded.
+We use additive scene loading in the game to allow having multiple scenes loaded at the same time. Scene loading and unloading is all done by a script called `SceneLoader` living in a scene called `PersistentManagers` (see below). The scene flow is as follows:
 
-On top of the native Unity scenes, we have a data layer made of ScriptableObjects called _Scene Data_. These bits of data are passed around and contain the reference to the actual Unity scene, in addition to some useful data like a descriptive Location name, and the music that plays in it. You can find them in `/ScriptableObjects/SceneData`.
+- The game always begins in a Unity scene called `Initialization`. This scene is almost empty, except for a script that loads the scene `PersistentManagers` and then requests the loading of `MainMenu`. Once this happens, `Initialization` doesn't have a function as is unloaded by the `SceneLoader` script.
+- `PersistentManagers` is a scene that is never unloaded, and houses the managers which perform across-scene operations, like playing audio or loading new locations. If you ever start the game from any other Unity scene, there is a little editor-only hack that will load `PersistentManagers` and other important scenes, so that these scripts are present.
+- Right after `Initialization` has given control to `PersistentManagers`, `MainMenu` is the first real scene loaded. This houses all the main menu UI, settings, and allows to begin gameplay.
+- After the main menu, gameplay begins and the loading system will load/unload what we call _Locations_. In addition to the scene(s) that constitute a Location, a permanent `Gameplay` scene is always loaded for as long as the player is in gameplay. This contains gameplay UI and other managers that only have a reason to be in Location scenes.
+- If the player returns to the main menu, `MainMenu` is loaded again and all the Location scenes are unloaded together with `Gameplay`.
+
+On top of the native Unity scenes, we have a data layer made of ScriptableObjects called `SceneDataSO`. These bits of data are passed around and contain the reference to the actual Unity scene file, in addition to some useful data like a descriptive Location name, and the music that plays in it. You can find them in `/ScriptableObjects/SceneData`.
 
 To create a new Location scene, check out [the related page](https://github.com/UnityTechnologies/open-project-1/wiki/Creating-a-new-playable-scene).
 
