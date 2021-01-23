@@ -7,7 +7,9 @@ Input in Chop Chop uses Unity's "new" [Input System package](https://docs.unity3
 - [More info](#more-info)
 
 ### Basic setup
-To read the Actions from the InputActions asset (which you can find in `/Settings/Input/GameInput.inputactions`), we use what is called **Generate C# Class**, which creates a C# file that contains the interfaces we implement in the scripts. This removes the need to look up for Actions using a string, and allows us to have auto-completion in code. You can find more info on this technique [in the package manual](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.1/manual/ActionAssets.html#auto-generating-script-code-for-actions).
+![Input Actions mapping](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/InputActions.png)
+
+To read the Actions from the InputActions asset (pictured above, and which you can find in `/Settings/Input/GameInput.inputactions`), we use what is called **Generate C# Class**, which creates a C# file that contains the interfaces we implement in the scripts. This removes the need to look up for Actions using a string, and allows us to have auto-completion in code. You can find more info on this technique [in the package manual](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.1/manual/ActionAssets.html#auto-generating-script-code-for-actions).
 
 The file generated can be found under `/Scripts/Input/GameInput.cs`.
 
