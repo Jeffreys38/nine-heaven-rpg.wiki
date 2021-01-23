@@ -16,6 +16,9 @@ We use additive scene loading in the game to allow having multiple scenes loaded
 - After the main menu, gameplay begins and the loading system will load/unload what we call _Locations_. In addition to the scene(s) that constitute a Location, a permanent `Gameplay` scene is always loaded for as long as the player is in gameplay. This contains gameplay UI and other managers that only have a reason to be in Location scenes.
 - If the player returns to the main menu, `MainMenu` is loaded again and all the Location scenes are unloaded together with `Gameplay`.
 
+![Scene architecture diagram](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/SceneArchitecture_diagram.jpg)
+(this diagram is [also available on Miro](https://miro.com/app/board/o9J_khLZ3kQ=/?moveToWidget=3074457353275877659&cot=14) for bigger text)
+
 On top of the native Unity scenes, we have a data layer made of ScriptableObjects called `SceneDataSO`. These bits of data are passed around and contain the reference to the actual Unity scene file, in addition to some useful data like a descriptive Location name, and the music that plays in it. You can find them in `/ScriptableObjects/SceneData`.
 
 To create a new Location scene, check out [the related page](https://github.com/UnityTechnologies/open-project-1/wiki/Creating-a-new-playable-scene).
