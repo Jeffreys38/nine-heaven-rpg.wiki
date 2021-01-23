@@ -1,4 +1,5 @@
 ![State Machine diagram](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/StateMachine_diagram.jpg)
+([bigger version on Miro](https://miro.com/app/board/o9J_khLZ3kQ=/?moveToWidget=3074457350985450798&cot=14))
 
 A state machine is an object that can be in one of multiple **states**. Each of these **states** performs a specific set of **actions**, and can **transition** to different **states** based on predefined **conditions**.
 
