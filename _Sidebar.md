@@ -1,16 +1,16 @@
 [Home](https://github.com/UnityTechnologies/open-project-1/wiki)
 ### Exploring the project
-* [Game architecture overview](https://github.com/UnityTechnologies/open-project-1/wiki/Game-Architecture-Overview)
+* [Game architecture overview](https://github.com/UnityTechnologies/open-project-1/wiki/Game-architecture-overview)
 * [Playing the game in Unity](https://github.com/UnityTechnologies/open-project-1/wiki/Playing-the-game)
 * [Creating a new playable scene](https://github.com/UnityTechnologies/open-project-1/wiki/Creating-a-new-playable-scene)
-* Building
+* [Building the game](https://github.com/UnityTechnologies/open-project-1/wiki/Building-the-game)
 
 ### Game systems
 The game logic explained, with API examples. For programmers.
 * [Event system](https://github.com/UnityTechnologies/open-project-1/wiki/Event-system)
-* [State machine](https://github.com/UnityTechnologies/open-project-1/wiki/State-Machine)
+* [State machine](https://github.com/UnityTechnologies/open-project-1/wiki/State-machine)
 * [Input](https://github.com/UnityTechnologies/open-project-1/wiki/Input)
-* [Object pooling](https://github.com/UnityTechnologies/open-project-1/wiki/Object-Pooling)
+* [Object pooling](https://github.com/UnityTechnologies/open-project-1/wiki/Object-pooling)
 * [Factory](https://github.com/UnityTechnologies/open-project-1/wiki/Factory)
 * Audio system
 * Narrative
@@ -21,8 +21,8 @@ The game logic explained, with API examples. For programmers.
 * User Interface
 
 ### Graphics
-* [Shading model](https://github.com/UnityTechnologies/open-project-1/wiki/Shading-Model)
-    * [Shader add-ons](https://github.com/UnityTechnologies/open-project-1/wiki/Shader-Add-ons)
+* [Shading model](https://github.com/UnityTechnologies/open-project-1/wiki/Shading-model)
+    * [Shader add-ons](https://github.com/UnityTechnologies/open-project-1/wiki/Shader-add-ons)
 * Baking GI
 
 ### Game design
