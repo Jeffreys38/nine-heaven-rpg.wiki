@@ -35,5 +35,6 @@ The main light and additional lights information is gathered using some custom H
 
 ### More info
 
+- To know more about the art style of the game, read the [Art Contribution Guidelines document](https://docs.google.com/document/d/18zqe31J8EipTiEBZuwzLyG3jH7-5teAOViLEio4uko8/edit#).
 - Check out the initial introduction of the Toon Shading in [Episode 1 of the Livestream](https://youtu.be/O4N4s6BKNH0?t=2877) (47:57). Keep in mind that some details of the implementation might have changed since then.
 - The video [Devlog 1: How we built the Toon Shading](https://www.youtube.com/watch?v=GGTTHOpUQDE) is a great and visual way to learn some of the above. However, keep in mind that the shading model has evolved since that video, so always use the version of the shader in the project as a reference to build something new.
