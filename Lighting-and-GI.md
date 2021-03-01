@@ -4,6 +4,12 @@ The lighting model in Chop Chop is pretty simple, and it relies a lot on the sha
 
 As pictured in the image above, static objects get their shadows baked and approximated by the shader. These shadows are flat and never become fully black. Dynamic objects instead (like the Plant Critter pictured) cast a black shadow on static objects (the ground in this case), but only semi-opaque shadows on static objects lit by light probes (like the little rock, pictured).
 
+## Table of Contents
+- [Light setup](#Light-setup)
+- [Objects setup](#Objects-setup)
+- [Skybox and Ambient](#Skybox-and-Ambient)
+- [Baking settings](#Baking-settings)
+
 ### Light setup
 The scene setup is extremely simple: we have just one directional light representing the sun and set to Mixed mode. This light has intensity 1 and colour #FFF4D6 (for full day scenes), and is set to provide Soft Shadows.
 
