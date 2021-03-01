@@ -23,7 +23,7 @@ The game logic explained, with API examples. For programmers.
 ### Graphics
 * [Shading model](https://github.com/UnityTechnologies/open-project-1/wiki/Shading-model)
     * [Shader add-ons](https://github.com/UnityTechnologies/open-project-1/wiki/Shader-add-ons)
-* Baking GI
+* [Lighting and GI](https://github.com/UnityTechnologies/open-project-1/wiki/Lighting-and-GI)
 
 ### Game design
 How-tos for designers to expand the game's gameplay.
