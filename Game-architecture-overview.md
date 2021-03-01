@@ -41,4 +41,6 @@ We use them a lot, so get familiar with them by checking out [the Event System p
 We rely a lot of ScriptableObjects to drive the data in the game. Dialogues, quests, character names, events, state machine actions, and much more, are all stored in the folder `/ScriptableObjects`. All of the data that is strings is localised using Unity's [Localisation package](https://docs.unity3d.com/Packages/com.unity.localization@0.9/manual/index.html).
 
 ### Addressables and AssetBundles
-We use AssetBundles to package scenes, Prefabs, and everything in the game into chunks of data that we can load when necessary. To do this, we use the Addressable Assets package, which builds an abstraction layer over AssetBundles and makes the packaging easier.
+We use AssetBundles to package scenes, Prefabs, and everything in the game into chunks of data that we can load when necessary. To do this, we use the [Addressable Assets package](https://docs.unity3d.com/Packages/com.unity.addressables@1.17/manual/index.html), which builds an abstraction layer over AssetBundles and makes the packaging easier.
+
+You can read more about packaging assets on the page regarding [building the game](https://github.com/UnityTechnologies/open-project-1/wiki/Building-the-game).
