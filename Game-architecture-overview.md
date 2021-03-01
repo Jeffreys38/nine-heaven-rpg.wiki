@@ -1,4 +1,4 @@
-This page is designed to give you a quick overview of the game architecture. Much more details is provided in each page linked below.
+This page is designed to give you a quick overview of the game architecture. Many more details are provided in each page linked below.
 
 ## Table of Contents
 - [Scenes](#Scenes)
