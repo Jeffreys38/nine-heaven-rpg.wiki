@@ -7,7 +7,8 @@ As pictured in the image above, static objects get their shadows baked and appro
 ## Table of Contents
 - [Light setup](#Light-setup)
 - [Objects setup](#Objects-setup)
-- [Skybox and Ambient](#Skybox-and-Ambient)
+- [Ambient lighting](#Ambient-lighting)
+- [Skybox](#Skybox)
 - [Baking settings](#Baking-settings)
 
 ### Light setup
@@ -16,16 +17,17 @@ The scene setup is extremely simple: we have just one directional light represen
 ### Objects setup
 All big pieces of environement geometry are set to static (Contribute GI), while all small objects (like grass, pebbles, flowers) are set to static but they have Receive Global Illumination set to Light Probes on their MeshRenderer components.
 
-### Skybox and Ambient
+### Ambient lighting
+Ambient lighting is provided using a gradient: #B1BFD4 (Sky) #23353F (Equator) #1E241E (Ground).
+
+![Ambient Settings](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/AmbientSettings.png?raw=true)
+
+### Skybox
 The skybox is a Cubemap skybox material using a custom cubemap which we bake in the scene `Scenes/Skybox/ClearSky`, using a Reflection Probe placed in the centre of the scene. This scene is not actually used in the game.
 
 ![Skybox scene](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/SkyboxScene.png?raw=true)
 
 For the purpose of baking the sun in the cubemap, we have a fake sun in the sky done using a simple white sphere (seen in the image above).
-
-However, in normal scenes the ambient lighting is provided using a gradient: #B1BFD4 (Sky) #23353F (Equator) #1E241E (Ground).
-
-![Ambient Settings](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/AmbientSettings.png?raw=true)
 
 ### Baking settings
 For baking GI, we use Mixed lighting mode set to Subtractive. Realtime shadow colour doesn't matter, since it's forced to a different colour in the shader.
