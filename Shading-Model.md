@@ -7,7 +7,7 @@ This article helps you orient yourself in the different ShaderGraphs and Subgrap
     - [Subgraphs](#subgraphs)
     - [Shader keywords](#shader-keywords)
     - [Custom HLSL](#custom-hlsl)
-    - [Using the shader in other projects](#using-the-shader-in-other-projects)
+- [Using the shader in other projects](#using-the-shader-in-other-projects)
 - [More info](#more-info)    
 
 ### Shading model
@@ -34,7 +34,7 @@ Notice that the lighting subgraphs rely on a variety of shader keywords, such as
 #### Custom HLSL
 The main light and additional lights information is gathered using some custom HLSL, which is embedded in the graph using [Custom Function nodes](https://docs.unity3d.com/Packages/com.unity.shadergraph@10.2/manual/Custom-Function-Node.html). You can find the HLSL code in the folder `/Shaders/CustomHLSL`.
 
-#### Using the shader in other projects
+### Using the shader in other projects
 To extract the shader and use it in another project, there are a couple of things that are required.
 First, all the necessary files are in the `/Shaders/` folder. Don't forget to take the SubGraphs: `ToonShading.subgraph`, `ToonLightingModel.subgraph`, and more, are all necessary to make the base `Toon` shader work. And the custom HLSL.
 
