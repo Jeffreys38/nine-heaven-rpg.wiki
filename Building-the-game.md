@@ -13,3 +13,11 @@ Once content has been built, you can kick off a regular build from the menu _Fil
 If the process completes without errors in the Console, you will find the build in the folder you chose to build into. To find the built AssetBundles, navigate to `Chop Chop_Data/StreamingAssets/aa/[Platform]` (on Windows) or, (on Mac) right-click the `.app` file and choose "Show package contents", then navigate to `/Contents/Data/StreamingAssets/aa/`.
 
 Notice that if you only update scripts, you can create a new build without necessarily building the content first.
+
+Note: In case you encounter an error mentioning the Windows 10 SDK, make sure to install the Universal Windows Platform Build Support module. You can install it from the Unity Hub by going to the Installs tab and adding the module.
+
+``` 
+Exception: C++ code builder is unable to build C++ code. In order to build C++ code for Windows Desktop, you must have one of these installed:
+Visual Studio 2015 with C++ compilers and Windows 10 SDK (it cannot build C++ code because it is not installed or missing C++ workload component)
+Visual Studio 2015 installation is found by looking at "SOFTWARE\Microsoft\VisualStudio\14.0_Config\InstallDir" in the registry
+Windows 10 SDK is found by looking at "SOFTWARE\Wow6432Node\Microsoft\Microsoft SDKs\Windows\v10.0\InstallationFolder" in the registry
