@@ -16,12 +16,12 @@ The shader takes care of both dynamic (**1**) and static geometry (**2**) in a s
 
 ![Shading Style](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/ShadingStyle.jpg)
 
-**1. Dynamic geometry** (the player, NPCs, enemies, and all usable tools) are shaded with two colours: one is full light, and the other shadow. The shadow the cast on static geometry is fully black. Additionally, they display a black outline that sets them off from the background. They receive an additional pass of light due to Light Probes. This pass is overlaid on top and just adjusts the brightness of the existing toon shading (i.e. it doesn't produce additional toon areas of light).
+**1. Dynamic geometry** (the player, NPCs, enemies, and all usable tools) are shaded with two colours: one is full light, and the other shadow. The shadow the cast on static geometry is almost fully black. They receive an additional pass of light due to Light Probes. This pass is overlaid on top and just adjusts the brightness of the existing toon shading (i.e. it doesn't produce additional toon banding).
 
-**2. Static geometry** (scenery, buildings, nature, ground, etc.) has colours that are more gentle and not so contrasted. The toon shading is 3 stripes, and they are not as hardly defined as the ones for the character. This geometry should have baked GI, so presenting a big range of light/shadow which is then simplified into these 3 bands.  The shadows they cast are also paler, and made of 3 bands depending on their intensity (this comes from the lightmap).
+**2. Static geometry** (scenery, buildings, nature, ground, etc.) has colours that are more gentle and not so contrasted. The toon shading is 3 stripes, and they are not as hardly defined as the ones for the character. This geometry needs GI to be baked.  The shadows they cast are also paler, and made of 3 bands depending on their intensity (they are not dynamic shadows, but part of the lightmap).
 
 #### Subgraphs
-Inside the `ToonShading.subgraph`, you'll find more Subgraphs such as `ToonLightingModel.subgraph`, which is responsible for the main directional ligth, the lightmaps, and the Light Probes, or `AdditionalLights.subgraph` which does the same thing, in a simplified way, for additional point lights (they don't cast shadows). Both of these light contributions are composited on each other to give the final lighting, on which the outline (`Outline.subgraph`) is added.
+Inside the `ToonShading.subgraph`, you'll find more Subgraphs such as `ToonLightingModel.subgraph`, which is responsible for the main directional ligth, the lightmaps, and the Light Probes, or `AdditionalLights.subgraph` which does the same thing, in a simplified way, for additional point lights (they don't cast shadows). Both of these light contributions are composited on each other to give the final lighting.
 
 #### Shader keywords
 Notice that the lighting subgraphs rely on a variety of shader keywords, such as:
@@ -40,12 +40,12 @@ First, all the necessary files are in the `/Shaders/` folder. Don't forget to ta
 
 Then, there are a couple of options that need to be tweaked in the Universal Render Pipeline asset:
 - Shadow cascades need to be enabled. Either 2 or 4. With no shadow cascades, the custom HLSL will fail and return magenta. You can probably tweak the code to work with no cascades, but it's up to you.
-- Anti-aliasing needs to be enabled to see the outline (any level, 2x is ok). This forces a depth-prepass which is necessary for the depth calculations the outline uses to render.
 
-Finally, if you want to use the outline, you need to enable the custom Render Feature called `DepthsNormalFeature` in your URP Renderer asset. Take a look at the setup we have in `/Settings/Graphics/ToonRendererData.asset`. Keep in mind that here there are other features you might not need, like the ones regarding character occlusion (_OccludingObjects_, _CharacterObstructed_) and the water (_Water_).
+Keep in mind that here there are some renderer features you might not need in your project, like the ones regarding character occlusion (_OccludingObjects_, _CharacterObstructed_) and the water (_Water_).
 
 ### More info
 
+- In earlier versions of the game, dynamic characters used to have an outline. We removed it [in this commit](https://github.com/UnityTechnologies/open-project-1/commit/067988863a7c675894580ae1e6cb26c56fe9be53), so if you're interested in the effect, you can fetch it from previous commits.
 - To know more about the art style of the game, read the [Art Contribution Guidelines document](https://docs.google.com/document/d/18zqe31J8EipTiEBZuwzLyG3jH7-5teAOViLEio4uko8/edit#).
 - Check out the initial introduction of the Toon Shading in [Episode 1 of the Livestream](https://youtu.be/O4N4s6BKNH0?t=2877) (47:57). Keep in mind that some details of the implementation might have changed since then.
 - The video [Devlog 1: How we built the Toon Shading](https://www.youtube.com/watch?v=GGTTHOpUQDE) is a great and visual way to learn some of the above. However, keep in mind that the shading model has evolved since that video, so always use the version of the shader in the project as a reference to build something new.
