@@ -1,11 +1,17 @@
-To create a new Unity scene from scratch and be able to play in it, you need to provide it with a few fundamental components. They are all located in the folder `/Prefabs/Gameplay`.
+To create a new Unity scene from scratch and be able to play in it, you need to provide a few fundamental Prefabs. They are all located in the folder `/Prefabs/Gameplay`.
 
-1. **Drag the Prefab "EditorInitializer" to the scene**  
-Once you press Play this Prefab loads the necessary "manager" scenes to make the game playable. If you don't include this, the player won't be spawned when pressing Play.
-2. **Drag the Prefab "CameraSystem" into the scene**  
-This Prefab contains the main Camera (which includes the Cinemachine Brain component) and the main Cinemachine virtual camera, a FreeLook, which follows the player character during gameplay. The FreeLook is initially without a target, this will be provided dynamically when the game enters Play Mode.
-3. **Drag the Prefab "SpawnSystem" into the scene**  
+1. Add the **EditorInitializer** Prefab  
+The script on this Prefab (EditorColdStartup component) loads the necessary "manager" scenes to make the game playable and to allow the player character to move between Locations. If this Prefab is missing, the player character will not be spawned when pressing Play.  
+**Important:** This script needs to reference a ScriptableObject of type `SceneData` to work. This is what tells the loading system what scene the game is starting from. Create one (preferably in the folder `/ScriptableObjects/SceneData`) and make sure its **Scene Type** property is set to **Location**, then reference the correct scene file in it. Finally, reference this newly created ScriptableObject into the EditorColdStartup component, in the property **This Scene SO**.
+
+2.  Add the **CameraSystem** Prefab  
+This Prefab contains the Camera (which includes the CinemachineBrain component) and the main Cinemachine virtual camera, a FreeLook, which follows the player character during gameplay. The FreeLook initially contains a dummy target, which is swapped dynamically with the player character when the game enters Play Mode.  
+If present, remove the default Camera GameObject.
+
+3. Add the **SpawnSystem** Prefab  
 This Prefab takes care of spawning the player. In a normal game situation, it would spawn it in a specific position (entry point) depending on which scene the player is coming from. When testing individual scenes, it will spawn it in a default location (see children GameObjects).
-4. **Add some geometry to walk on**  
-Add a plane, or any geometry that the character can walk on. Ensure it has a collider (any), and that the default spawn location GameObject under the SpawnSystem is placed above it.
-5. **Press Play**
+
+4. Add some geometry to walk on  
+Add a plane, or any geometry that the character can walk on. Ensure it has a collider (any), and that the default spawn location GameObject (in the SpawnSystem Prefab) is placed above it.
+
+5. Press Play
