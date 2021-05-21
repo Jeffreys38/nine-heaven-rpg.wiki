@@ -30,7 +30,7 @@ For baking GI, we use Mixed lighting mode set to Subtractive. Realtime shadow co
 
 When we bake lightmaps, much of the nuance of the lightmaps is actually lost because of the toon shader approximating gradients. For this reason, many baking parameters like the number of samples or the lightmap resolution don't make much of a difference.
 
-Since from Unity 2020.3 LTS lighting settings are stored in a file, you can use the ones coming from a file called "Locations', which is found in `/Settings/LightBakingSettings/`. Please don't modify the values of this file, as it is used to bake all Locations in the game.
+Since from Unity 2020.3 LTS lighting settings are stored in a file, you can use the ones coming from a file called "Locations', which is found in `/Settings/LightBakingSettings/`. Please don't modify the values of this file, as it is used to bake all Locations in the game. If you want to make quick tests or have to bake non-final scenes, such as whiteboxing, use the file "LowResBakes" in the same folder.
 
 ![Baking settings](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/BakingSettings.png?raw=true)
 
