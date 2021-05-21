@@ -30,12 +30,14 @@ For baking GI, we use Mixed lighting mode set to Subtractive. Realtime shadow co
 
 When we bake lightmaps, much of the nuance of the lightmaps is actually lost because of the toon shader approximating gradients. For this reason, many baking parameters like the number of samples or the lightmap resolution don't make much of a difference.
 
+Since from Unity 2020.3 LTS lighting settings are stored in a file, you can use the ones coming from a file called "Locations', which is found in `/Settings/LightBakingSettings/`. Please don't modify the values of this file, as it is used to bake all Locations in the game.
+
 ![Baking settings](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/BakingSettings.png?raw=true)
 
-The most important parameters are the ones as follows:
-- We bake Ambient Occlusion and sometimes with Direct Contribution set to 2, to make it stand out a bit more.
-- Lightmap resolution is set to very low values, like 10 or even 5 in some big scenes. When making test bakes, we go down to 2.
-- Directional mode is set to Non-Directional because we don't need that extra set of maps, given that we don't use a PBR workflow.
+If you want to create your own settings, the most important parameters are the ones as follows:
+- We bake **Ambient Occlusion** and sometimes with Direct Contribution set to 2, to make it stand out a bit more.
+- **Lightmap resolution** is set to very low values, like 10 or even 5 in some big scenes. When making test bakes, we go down to 2.
+- Directional mode is set to **Non-Directional** because we don't need that extra set of maps, given that we don't use a PBR workflow.
 
 ## Night scenes
 For night scenes (currently only a test, found at `/Scenes/WIP/NightGround.unity`) decrease the intensity of the main light to .1 before baking. Once baking is complete, bring it back to 1, so it lights dynamic objects correctly.
