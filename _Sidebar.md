@@ -20,10 +20,11 @@ The game logic explained, with API examples. For programmers.
 * Combat
 * User Interface
 
-### Graphics
+### Graphics and worldbuilding
 * [Shading model](https://github.com/UnityTechnologies/open-project-1/wiki/Shading-model)
     * [Shader add-ons](https://github.com/UnityTechnologies/open-project-1/wiki/Shader-add-ons)
 * [Lighting and GI](https://github.com/UnityTechnologies/open-project-1/wiki/Lighting-and-GI)
+* [Scene structure](https://github.com/UnityTechnologies/open-project-1/wiki/Scene-structure)
 
 ### Game design
 How-tos for designers to expand the game's gameplay.
