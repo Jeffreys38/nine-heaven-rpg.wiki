@@ -1,4 +1,6 @@
 [Home](https://github.com/UnityTechnologies/open-project-1/wiki)
+[Livestream and Devlog videos](https://github.com/UnityTechnologies/open-project-1/wiki/Livestream-and-devlogs)
+
 ### Basics
 * [Game architecture overview](https://github.com/UnityTechnologies/open-project-1/wiki/Game-architecture-overview)
 * [Playing the game in Unity](https://github.com/UnityTechnologies/open-project-1/wiki/Playing-the-game)
