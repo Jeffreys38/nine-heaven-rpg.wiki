@@ -6,7 +6,7 @@
 * [Building the game](https://github.com/UnityTechnologies/open-project-1/wiki/Building-the-game)
 
 ### World building and Graphics
-* [Scene structure](https://github.com/UnityTechnologies/open-project-1/wiki/Scene-structure)
+* [Scene structure](https://github.com/UnityTechnologies/open-project-1/wiki/Scene-structure-of-locations)
 * [Shading model](https://github.com/UnityTechnologies/open-project-1/wiki/Shading-model)
     * [Shader add-ons](https://github.com/UnityTechnologies/open-project-1/wiki/Shader-add-ons)
 * [Lighting and GI](https://github.com/UnityTechnologies/open-project-1/wiki/Lighting-and-GI)
