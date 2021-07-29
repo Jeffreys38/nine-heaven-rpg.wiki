@@ -17,7 +17,7 @@ The game logic explained, with API examples. For programmers.
 * [State machine](https://github.com/UnityTechnologies/open-project-1/wiki/State-machine)
 * [Input](https://github.com/UnityTechnologies/open-project-1/wiki/Input)
 * [Object pooling](https://github.com/UnityTechnologies/open-project-1/wiki/Object-pooling)
-* [Factory](https://github.com/UnityTechnologies/open-project-1/wiki/Factory)
+    * [Factory](https://github.com/UnityTechnologies/open-project-1/wiki/Factory)
 * Audio system
 * Narrative
     * Dialogue system
