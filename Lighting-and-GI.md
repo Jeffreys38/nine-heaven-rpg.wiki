@@ -18,8 +18,12 @@ The scene setup is extremely simple: we have just one directional light represen
 ### Objects setup
 All big pieces of environment geometry are set to static (Contribute GI), while all small objects (like grass, pebbles, flowers) are set to static but the Receive Global Illumination property is set to Light Probes on their MeshRenderer components.
 
+You might notice that despite being set as static, many objects don't have the Batching Static flag on. This is because some objects (mainly nature and plants) use a shader that relies on object position to tint it randomly. Batching objects together breaks the shader since positional information is lost, so we disable this property to avoid the mesh being batched. On these objects we usually enable [GPU Instancing](https://docs.unity3d.com/Manual/GPUInstancing.html) on the material.
+
 #### Scale in Lightmap
-For some objects that have a high frequency of details but small size, we use a Scale in Lightmap factor higher than 1. This prevents unwanted artifacts since we bake at a very low lightmap resolution (see [Baking settings](#Baking-settings)).
+Since we bake at a very low lightmap resolution (see [Baking settings](#Baking-settings)), some objects with high frequency details but small size used to produce light artifacts with dark areas even in parts that were fully lit. To cope with this, we use a Scale in Lightmap factor higher than 1 on those Prefabs (usually 1.5 to 2), effectively raising the baking resolution ad-hoc just for those objects.
+
+Examples of this are the two stools, and the ferns present on the beach scene.
 
 **[TODO: ADD STOOLS IMAGE]**
 
