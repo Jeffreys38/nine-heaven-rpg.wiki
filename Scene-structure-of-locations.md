@@ -8,6 +8,7 @@ We have recurring elements in all location scenes, divided into categories by em
 - [Gameplay logic](#Gameplay-logic)
     - [Entrances and exits](#Entrances-and-exits)
 - [Environment](#Environment)
+    - [Scene chunks](#Scene-chunks)
 
 ### Manager prefabs
 In this category we have some prefabs that act as global managers, who are generally necessary to play the game, and only exist in one copy. Many of these managers are waiting for an event (see [Event System](https://github.com/UnityTechnologies/open-project-1/wiki/Event-system)) called OnSceneReady to start. This event is fired by the SceneLoader script present in the scene PersistentManagers, once a location is fully loaded.
@@ -60,3 +61,17 @@ These meshes are usually planes modelled with ProBuilder. They use a material us
 **Note:** it is important to modify these meshes (either their geometry or the vertex colours) inside the Prefab they belong to. If you do it in the scene, the modifications will be added as an override to the Prefab, and won't propagate to other scenes.
 
 **[TODO: ADD LANDMASS OVERRIDES DROPDOWN PIC]**
+
+#### Scene chunks
+"Scene chunks" is a name we have given to mega-Prefabs that represent whole sections of a location, usually bunches of rocks that act as visual dividers between locations to create separation and allow us to hide other scenes, in order not to create an endless visual field. The peculiarity of scene chunks is that often there are two versions of the same Prefab, one with less details (let's call them _blockout_) and one with more (the _closeups_).
+
+You could think of them almost as two levels of an LOD, except that, since the game is not open world, we never get to have both level of detail in the same scene since we don't move away from the closeup ones, and we don't move close enough to the blockout ones. With respect to a pure LOD solution (like the one built-in in Unity) this has a couple of advantages: first, we're not holding multiple meshes in memory, and second, we don't bake both versions in each scene so we save quite some space on lightmaps too.
+
+Each location is usually composed of a bunch of closeup scene chunks (identified by the "-CL" termination in the name, which stands for "closeup") that are close to the player and sometimes provide walking ground. In the background, you will see a bunch of blockout chunks for scenes that are out of reach.  
+As the player moves to another location, that new location will be composed of closeup chunks for that location, and again blockout chunks of other locations, and so on.
+
+**Example:** the first scene in the game, Beach, contains all closeup chunks for the beach itself and for the close Prefabs up the hill, but only blockout Prefabs for the sides of the hill that are barely visible to the player.
+
+**[TODO: ADD BEACH SCENE CHUNKS IMAGE]**
+
+Most of the distant geometry from faraway scenes is captured in the skybox, which is baked by a Reflection Probe in a special scene called IslandMaster, located in `/Scenes/WIP`.
