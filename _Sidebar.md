@@ -1,5 +1,5 @@
 [Home](https://github.com/UnityTechnologies/open-project-1/wiki)  
-[Video material](https://github.com/UnityTechnologies/open-project-1/wiki/Livestream-and-devlogs)
+[Video materials](https://github.com/UnityTechnologies/open-project-1/wiki/Livestream-and-devlogs)
 
 ### Basics
 * [Game architecture overview](https://github.com/UnityTechnologies/open-project-1/wiki/Game-architecture-overview)
