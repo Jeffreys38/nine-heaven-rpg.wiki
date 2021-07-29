@@ -5,6 +5,12 @@
 * [Creating a new playable scene](https://github.com/UnityTechnologies/open-project-1/wiki/Creating-a-new-playable-scene)
 * [Building the game](https://github.com/UnityTechnologies/open-project-1/wiki/Building-the-game)
 
+### Graphics and worldbuilding
+* [Shading model](https://github.com/UnityTechnologies/open-project-1/wiki/Shading-model)
+    * [Shader add-ons](https://github.com/UnityTechnologies/open-project-1/wiki/Shader-add-ons)
+* [Lighting and GI](https://github.com/UnityTechnologies/open-project-1/wiki/Lighting-and-GI)
+* [Scene structure](https://github.com/UnityTechnologies/open-project-1/wiki/Scene-structure)
+
 ### Game systems
 The game logic explained, with API examples. For programmers.
 * [Event system](https://github.com/UnityTechnologies/open-project-1/wiki/Event-system)
@@ -19,12 +25,6 @@ The game logic explained, with API examples. For programmers.
 * Inventory and Cooking
 * Combat
 * User Interface
-
-### Graphics and worldbuilding
-* [Shading model](https://github.com/UnityTechnologies/open-project-1/wiki/Shading-model)
-    * [Shader add-ons](https://github.com/UnityTechnologies/open-project-1/wiki/Shader-add-ons)
-* [Lighting and GI](https://github.com/UnityTechnologies/open-project-1/wiki/Lighting-and-GI)
-* [Scene structure](https://github.com/UnityTechnologies/open-project-1/wiki/Scene-structure)
 
 ### Game design
 How-tos for designers to expand the game's gameplay.
