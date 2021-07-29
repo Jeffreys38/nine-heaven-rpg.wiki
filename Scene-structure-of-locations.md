@@ -43,8 +43,20 @@ Cutscenes might also be present here (not in all locations) and they are usually
 #### Entrances and exits
 A location can have multiple entrances and exits and they are supposed to be connecting physical locations, so we have setup a mechanism to determine - once a new scene is loaded - where the player should be entering it from. This relies on a Scriptable Object of type `PathStorageSO`, referenced by multiple scripts in the game. This unique Scriptable Object contains a reference to a `PathSO` Scriptable Object, which identifies a virtual path connecting two locations. Paths have no direction, that's why they are used for both locations connected. If locations in the island can be imagined as nodes on a network, think of paths as virtual nodes that have no physical representation but connect two location nodes.
 
+**[TODO: ADD ENTRANCE PIC]**
+
 **Location exit**  
 These GameObjects have a trigger collider to detect the player which, OnTriggerEnter, fires an event on the LoadLocation event channel to notify the SceneLoader to load a new scene. At the same time, the exit writes into the `PathStorageSO` which `PathSO` to consider the last taken path.
 
 **Location entrance**  
 When the scene is loaded, the Spawn system finds all entrance objects in the scene and puts them in a list. When the player needs to be spawned, the Spawn system checks which entrance script references the same `PathSO` that is referenced in the `PathStorageSO` (ideally set by the previous location's exit). This means that the player took an exit in the previous scene that was supposed to take to _this entrance_, and so it spawns the player there.
+
+### Environment
+The last group contains all objects that are static and non-interactable. This usually includes the sea Prefab with the sea floor; one or more landmass Prefabs that act as the walkable base of a location; vegetation, rocks, and man-made structures.
+
+**Landmasses**  
+These meshes are usually planes modelled with ProBuilder. They use a material using a specific shader that allows to paint vertex colour to mix 4 ground textures (grass, cobblestone, sand and dirt). Check the Toon_Ground_VertexColour shader in `/Shaders/` to see how it works.
+
+**Note:** it is important to modify these meshes (either their geometry or the vertex colours) inside the Prefab they belong to. If you do it in the scene, the modifications will be added as an override to the Prefab, and won't propagate to other scenes.
+
+**[TODO: ADD LANDMASS OVERRIDES DROPDOWN PIC]**
