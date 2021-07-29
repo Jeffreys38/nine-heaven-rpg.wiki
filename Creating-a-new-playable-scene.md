@@ -1,4 +1,6 @@
-To create a new Unity scene from scratch and be able to play in it, you need to provide a few fundamental Prefabs. They are all located in the folder `/Prefabs/Gameplay/`.
+If you want to create a new location for the game, a good place to start is the scene _EmptyLocation, found in `/Scenes/Locations/`.
+
+To create a location completely from scratch instead and be able to play in it, you need to provide a few fundamental Prefabs. They are all located in the folder `/Prefabs/Gameplay/`.
 
 1. Add the **EditorInitializer** Prefab  
 The script on this Prefab (EditorColdStartup component) loads the necessary "manager" scenes to make the game playable and to allow the player character to move between Locations. If this Prefab is missing, the player character will not be spawned when pressing Play.  
