@@ -53,7 +53,11 @@ These GameObjects have a trigger collider to detect the player which, OnTriggerE
 When the scene is loaded, the Spawn system finds all entrance objects in the scene and puts them in a list. When the player needs to be spawned, the Spawn system checks which entrance script references the same `PathSO` that is referenced in the `PathStorageSO` (ideally set by the previous location's exit). This means that the player took an exit in the previous scene that was supposed to take to _this entrance_, and so it spawns the player there.
 
 ### Environment
-The last group contains all objects that are static and non-interactable. This usually includes the sea Prefab with the sea floor; one or more landmass Prefabs that act as the walkable base of a location; vegetation, rocks, and man-made structures.
+The last group contains all objects that are static and non-interactable. This usually includes the sea Prefab with the sea floor; one or more landmass Prefabs that act as the walkable base of a location; vegetation, rocks, tiny objects, and man-made structures.  
+
+To break up the world of Chop Chop, we chose not to use Additive scene loading. Instead, we always have one scene open at a time, and we make big use of macro-Prefabs as containers for individual Prefabs, to create reusable blocks that repeat in multiple scenes in order to help with the authoring.
+
+When modifying scenes, it's important to do so by entering Prefab mode, in order not to leave overrides in the scenes that would result in a mismatch between locations.
 
 **Landmasses**  
 These meshes are usually planes modelled with ProBuilder. They use a material using a specific shader that allows to paint vertex colour to mix 4 ground textures (grass, cobblestone, sand and dirt). Check the Toon_Ground_VertexColour shader in `/Shaders/` to see how it works.
