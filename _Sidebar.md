@@ -5,11 +5,11 @@
 * [Creating a new playable scene](https://github.com/UnityTechnologies/open-project-1/wiki/Creating-a-new-playable-scene)
 * [Building the game](https://github.com/UnityTechnologies/open-project-1/wiki/Building-the-game)
 
-### Graphics and worldbuilding
+### World building and Graphics
+* [Scene structure](https://github.com/UnityTechnologies/open-project-1/wiki/Scene-structure)
 * [Shading model](https://github.com/UnityTechnologies/open-project-1/wiki/Shading-model)
     * [Shader add-ons](https://github.com/UnityTechnologies/open-project-1/wiki/Shader-add-ons)
 * [Lighting and GI](https://github.com/UnityTechnologies/open-project-1/wiki/Lighting-and-GI)
-* [Scene structure](https://github.com/UnityTechnologies/open-project-1/wiki/Scene-structure)
 
 ### Game systems
 The game logic explained, with API examples. For programmers.
