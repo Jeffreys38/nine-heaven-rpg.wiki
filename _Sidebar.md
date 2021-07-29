@@ -1,5 +1,5 @@
 [Home](https://github.com/UnityTechnologies/open-project-1/wiki)
-### Exploring the project
+### Basics
 * [Game architecture overview](https://github.com/UnityTechnologies/open-project-1/wiki/Game-architecture-overview)
 * [Playing the game in Unity](https://github.com/UnityTechnologies/open-project-1/wiki/Playing-the-game)
 * [Creating a new playable scene](https://github.com/UnityTechnologies/open-project-1/wiki/Creating-a-new-playable-scene)
