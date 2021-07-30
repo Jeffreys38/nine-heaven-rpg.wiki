@@ -18,25 +18,27 @@ When playing an SFX, the Audio Manager will rely on a collection of emitters of 
 
 When playing music, it will always just go to the same `SoundEmitter` and ask it to play, fade in or out, or stop. We don't currently have support for cross-fading music.
 
-**[ADD AUDIO MANAGER PIC]**
+![Audio Manager script](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/AudioManager.png)
 
 ### Sound Emitters
 The `SoundEmitter` scripts receive direct orders from the `AudioManager` to play sounds. From there, they take control of a sound and they notify the `AudioManager` when they are done (for non-looping sounds), which puts them back into the available pool. Example methods are `PlayAudioClip`, `FadeMusicIn`, `FadeMusicOut`, `Pause`, `Resume`, `Stop`, `Finish`, and more.
 
 A `SoundEmitter` takes care of only one sound, so for composite SFX multiple `SoundEmitter` instances receive the request, each one spinning up its own `AudioSource`. In fact, some of them might be "done" before others, and go back in the pool before the whole SFX is over.
 
-**[ADD SOUND EMITTER PIC]**
+![Sound Emitters pool](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/SoundEmitters_Pool.png)
 
 ### Audio Cue ScriptableObjects
 An `AudioCueSO` is a ScriptableObject that acts as an index of individual AudioClips that make up a complex sound. If multiple AudioClips belong to the same group, they can be played in random order or with the same order every time.
 
-**[ADD COOKING POT AUDIOCUESO PIC]**
+![Audio Cue SO to play a composite sound](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/AudioCue_CompositeSFX.png)
 _The sound for the cooking pot is a looping sound, made up of two different SFXs (fire and boiling water) of different lenghts_
 
-**[ADD PLAYER ATTACK AUDIOCUESO PIC]**
+![Audio Cue SO to play a random sound from a list](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/AudioCue_RandomSFX.png)
 _The sound for the player receiving a hit is randomly selected from 3 different clips each time, and it doesn't loop_
 
 ### Audio Cue components
 The `AudioCue` class is a component added to Prefabs in the scene, to create positional 3D sounds that can be placed and configured by a designer, and which will usually play as soon as the scene starts. An example of this are the torches, the cooking pot, the waterfall, and other environmental sounds.
+
+![The Audio Cue component](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/AudioCue_Component.png)
 
 Audio Cues can also be played by another script, but this is rarely used in the game.
