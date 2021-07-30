@@ -3,7 +3,7 @@ As part of Open Projects we have produced a number of videos. This is an index o
 **Timings**  
 For each video, you can go to YouTube and use the links in the description or the chapters on the video's timeline to skip to the desired topic.
 
-**[TODO: ADD YOUTUBE TOPICS PIC]**
+![YouTube chapter markers](https://github.com/UnityTechnologies/open-project-1/raw/main/Docs/WikiImages/YouTube_chapters.png)
 
 ## The Devlogs
 Devlogs are pre-recorded short videos that cover one topic in a condensed format (10 mins or so).
