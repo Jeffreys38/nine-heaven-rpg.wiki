@@ -20,7 +20,7 @@ The game logic explained, with API examples. For programmers.
 * [Input](https://github.com/UnityTechnologies/open-project-1/wiki/Input)
 * [Object pooling](https://github.com/UnityTechnologies/open-project-1/wiki/Object-pooling)
     * [Factory](https://github.com/UnityTechnologies/open-project-1/wiki/Factory)
-* Audio system
+* [Audio system](https://github.com/UnityTechnologies/open-project-1/wiki/Audio-system)
 * Narrative
     * Dialogue system
     * Cutscenes system
