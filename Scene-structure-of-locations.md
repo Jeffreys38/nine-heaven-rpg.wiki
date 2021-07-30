@@ -1,6 +1,6 @@
 We have recurring elements in all location scenes, divided into categories by empty separator GameObjects.
 
-**[TODO: ADD HIERARCHY PIC]**
+![Scene Hierarchy](https://github.com/UnityTechnologies/open-project-1/raw/main/Docs/WikiImages/Location_SceneHierarchy.png)
 
 ## Table of Contents
 - [Manager prefabs](#Manager-prefabs)
@@ -44,7 +44,7 @@ Cutscenes might also be present here (not in all locations) and they are usually
 #### Entrances and exits
 A location can have multiple entrances and exits and they are supposed to be connecting physical locations, so we have setup a mechanism to determine - once a new scene is loaded - where the player should be entering it from. This relies on a Scriptable Object of type `PathStorageSO`, referenced by multiple scripts in the game. This unique Scriptable Object contains a reference to a `PathSO` Scriptable Object, which identifies a virtual path connecting two locations. Paths have no direction, that's why they are used for both locations connected. If locations in the island can be imagined as nodes on a network, think of paths as virtual nodes that have no physical representation but connect two location nodes.
 
-**[TODO: ADD ENTRANCE PIC]**
+![Entrance and Exit in the Beach scene](https://github.com/UnityTechnologies/open-project-1/raw/main/Docs/WikiImages/Entrance_Exit.png)
 
 **Location exit**  
 These GameObjects have a trigger collider to detect the player which, OnTriggerEnter, fires an event on the LoadLocation event channel to notify the SceneLoader to load a new scene. At the same time, the exit writes into the `PathStorageSO` which `PathSO` to consider the last taken path.
@@ -64,7 +64,7 @@ These meshes are usually planes modelled with ProBuilder. They use a material us
 
 **Note:** it is important to modify these meshes (either their geometry or the vertex colours) inside the Prefab they belong to. If you do it in the scene, the modifications will be added as an override to the Prefab, and won't propagate to other scenes.
 
-**[TODO: ADD LANDMASS OVERRIDES DROPDOWN PIC]**
+![Landmass Overrides dropdown](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/Landmass_OverridesDropdown.png)
 
 #### Scene chunks
 "Scene chunks" is a name we have given to mega-Prefabs that represent whole sections of a location, usually bunches of rocks that act as visual dividers between locations to create separation and allow us to hide other scenes, in order not to create an endless visual field. The peculiarity of scene chunks is that often there are two versions of the same Prefab, one with less details (let's call them _blockout_) and one with more (the _closeups_).
@@ -76,6 +76,6 @@ As the player moves to another location, that new location will be composed of c
 
 **Example:** the first scene in the game, Beach, contains all closeup chunks for the beach itself and for the close Prefabs up the hill, but only blockout Prefabs for the sides of the hill that are barely visible to the player.
 
-**[TODO: ADD BEACH SCENE CHUNKS IMAGE]**
+![Scene chunks in the Beach location](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/SceneChunks.png)
 
 Most of the distant geometry from faraway scenes is captured in the skybox, which is baked by a Reflection Probe in a special scene called IslandMaster, located in `/Scenes/WIP`.
