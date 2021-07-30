@@ -20,10 +20,10 @@ During the development of the game, we ran a livestream show called "The Journey
 1. [Episode 1](https://www.youtube.com/watch?v=O4N4s6BKNH0) - Intro to Open Projects and to Chop Chop, game story, toon shading, Shader Graph
 2. [Episode 2](https://www.youtube.com/watch?v=ukE73ifSrTM) - UI wireframing, event system, event channels, scene loading, state machine
 3. [Episode 3](https://www.youtube.com/watch?v=0lhLLnKitSI) - Game design, Input System, cutscenes, Timeline, Localisation
-4. [Episode 4](https://www.youtube.com/watch?v=FOaPPhYo8pU) - Audio playback, masking and tinting shaders, 
-5. [Episode 5](https://youtu.be/Jg1h-ox4yxk) - UI, inventory, world interactions, Prefab workflows, 
+4. [Episode 4](https://www.youtube.com/watch?v=FOaPPhYo8pU) - Audio playback, masking and tinting shaders
+5. [Episode 5](https://youtu.be/Jg1h-ox4yxk) - UI, inventory, world interactions, Prefab workflows
 6. [Episode 6](https://www.youtube.com/watch?v=khVu-Hwig4I) - Quest system, scene architecture, Animation Rigging package
-7. [Episode 7](https://www.youtube.com/watch?v=KBM-T-gjiaI) - Quest system, Localization package, combat, world building, whiteboxing,
+7. [Episode 7](https://www.youtube.com/watch?v=KBM-T-gjiaI) - Quest system, Localization package, combat, world building, whiteboxing
 8. [Episode 8](https://www.youtube.com/watch?v=sjNL41vlC0o) - Combat system, Addressable Assets, game music reveal
 9. [Episode 9](https://www.youtube.com/watch?v=_2Y2snH_Cg4) - Game story, quests, save system
 
